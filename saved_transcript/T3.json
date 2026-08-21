@@ -1,0 +1,101 @@
+[
+    {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 1,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.",
+    "predicted_question": "I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population."
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 2,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.",
+    "predicted_question": "What information would be most useful for you when reviewing INLEXZO?"
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 3,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.",
+    "predicted_question": "The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use."
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 4,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.\nAI: The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use.\nUser: That distinction is helpful for our clinicians.",
+    "predicted_question": "If your team wants to review the published study results, I can provide the approved materials available for promotional use."
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 5,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.\nAI: The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use.\nUser: That distinction is helpful for our clinicians.\nAI: If your team wants to review the published study results, I can provide the approved materials available for promotional use.\nUser: We would like to review that information in the context of our practice.",
+    "predicted_question": "How would you prefer to receive the approved materials after today's conversation?"
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 6,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.\nAI: The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use.\nUser: That distinction is helpful for our clinicians.\nAI: If your team wants to review the published study results, I can provide the approved materials available for promotional use.\nUser: We would like to review that information in the context of our practice.\nAI: How would you prefer to receive the approved materials after today's conversation?\nUser: That sounds appropriate. We can use the approved materials as a reference when we discuss treatment options.",
+    "predicted_question": "I can provide the appropriate approved resource and keep the discussion centered on the information available for promotional use."
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 7,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.\nAI: The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use.\nUser: That distinction is helpful for our clinicians.\nAI: If your team wants to review the published study results, I can provide the approved materials available for promotional use.\nUser: We would like to review that information in the context of our practice.\nAI: How would you prefer to receive the approved materials after today's conversation?\nUser: That sounds appropriate. We can use the approved materials as a reference when we discuss treatment options.\nAI: I can provide the appropriate approved resource and keep the discussion centered on the information available for promotional use.\nUser: That approach works for us.",
+    "predicted_question": "If an additional question requires Medical Information, I can capture it administratively and route it through the appropriate process without addressing the clinical content myself."
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 8,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.\nAI: The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use.\nUser: That distinction is helpful for our clinicians.\nAI: If your team wants to review the published study results, I can provide the approved materials available for promotional use.\nUser: We would like to review that information in the context of our practice.\nAI: How would you prefer to receive the approved materials after today's conversation?\nUser: That sounds appropriate. We can use the approved materials as a reference when we discuss treatment options.\nAI: I can provide the appropriate approved resource and keep the discussion centered on the information available for promotional use.\nUser: That approach works for us.\nAI: If an additional question requires Medical Information, I can capture it administratively and route it through the appropriate process without addressing the clinical content myself.\nUser: Understood. That will help us direct questions appropriately.",
+    "predicted_question": "If your office has an administrative question about access, I can help identify the appropriate resource or internal partner."
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 9,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.\nAI: The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use.\nUser: That distinction is helpful for our clinicians.\nAI: If your team wants to review the published study results, I can provide the approved materials available for promotional use.\nUser: We would like to review that information in the context of our practice.\nAI: How would you prefer to receive the approved materials after today's conversation?\nUser: That sounds appropriate. We can use the approved materials as a reference when we discuss treatment options.\nAI: I can provide the appropriate approved resource and keep the discussion centered on the information available for promotional use.\nUser: That approach works for us.\nAI: If an additional question requires Medical Information, I can capture it administratively and route it through the appropriate process without addressing the clinical content myself.\nUser: Understood. That will help us direct questions appropriately.\nAI: If your office has an administrative question about access, I can help identify the appropriate resource or internal partner.\nUser: We can have our administrative team review the relevant resources.",
+    "predicted_question": "I will also capture your feedback about the educational need so the next engagement can be more relevant."
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 10,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.\nAI: The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use.\nUser: That distinction is helpful for our clinicians.\nAI: If your team wants to review the published study results, I can provide the approved materials available for promotional use.\nUser: We would like to review that information in the context of our practice.\nAI: How would you prefer to receive the approved materials after today's conversation?\nUser: That sounds appropriate. We can use the approved materials as a reference when we discuss treatment options.\nAI: I can provide the appropriate approved resource and keep the discussion centered on the information available for promotional use.\nUser: That approach works for us.\nAI: If an additional question requires Medical Information, I can capture it administratively and route it through the appropriate process without addressing the clinical content myself.\nUser: Understood. That will help us direct questions appropriately.\nAI: If your office has an administrative question about access, I can help identify the appropriate resource or internal partner.\nUser: We can have our administrative team review the relevant resources.\nAI: I will also capture your feedback about the educational need so the next engagement can be more relevant.\nUser: Thank you. This was a useful and focused discussion.",
+    "predicted_question": "I will leave the approved materials with you and follow up on the educational questions you raised."
+  },
+  {
+    "sheet": "Bladder",
+    "s_no": 3,
+    "brand": "Inlexzo",
+    "persona": "OS",
+    "turn_index": 11,
+    "context": "AI: I appreciate your time. I wanted to understand how your team is currently approaching patients with BCG-unresponsive non-muscle invasive bladder cancer.\nUser: The HCP explained that the group is looking for consistent ways to identify appropriate patients.\nAI: I understand. For today's discussion, I would like to focus on understanding the clinical evidence supporting INLEXZO in the approved patient population.\nUser: Our main educational need is understanding which patients fall within the approved population.\nAI: What information would be most useful for you when reviewing INLEXZO?\nUser: That aligns with what our team is looking for. We want to make sure our questions are answered with the appropriate information.\nAI: The labeled population is an important starting point, so confirming whether a patient falls within the approved indication is central to appropriate use.\nUser: That distinction is helpful for our clinicians.\nAI: If your team wants to review the published study results, I can provide the approved materials available for promotional use.\nUser: We would like to review that information in the context of our practice.\nAI: How would you prefer to receive the approved materials after today's conversation?\nUser: That sounds appropriate. We can use the approved materials as a reference when we discuss treatment options.\nAI: I can provide the appropriate approved resource and keep the discussion centered on the information available for promotional use.\nUser: That approach works for us.\nAI: If an additional question requires Medical Information, I can capture it administratively and route it through the appropriate process without addressing the clinical content myself.\nUser: Understood. That will help us direct questions appropriately.\nAI: If your office has an administrative question about access, I can help identify the appropriate resource or internal partner.\nUser: We can have our administrative team review the relevant resources.\nAI: I will also capture your feedback about the educational need so the next engagement can be more relevant.\nUser: Thank you. This was a useful and focused discussion.\nAI: I will leave the approved materials with you and follow up on the educational questions you raised.",
+    "predicted_question": "END of the conversation"
+  }
+]
